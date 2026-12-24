@@ -16,4 +16,4 @@ English-language slides for Introduction to Machine Learning. The Part 1 PDF con
 
 ## Attribution and use
 
-Draft for review. Confirm authorship, contributor attribution and permission to share before publication. No license has been assigned.
+The PDF retains the source slides and any attribution they contain. No license has been assigned.
