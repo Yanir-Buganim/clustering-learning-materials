@@ -2,6 +2,8 @@
 
 English-language slides for Introduction to Machine Learning. The Part 1 PDF contains slides 1–20 of the updated clustering deck.
 
+Status: In progress.
+
 ## Topics
 
 - Clustering without labels and partitioning
